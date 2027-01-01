@@ -1,9 +1,9 @@
 updater-manifest 1
 channel stable
-counter 101
+counter 104
 expires 0
 file host 2026.12.25.154-0d6c4616 f8a397a5ad32abea1086c9c0bcce84035cc0093f1bfc6d5bfe4f18593c0bb464 5694003 https://github.com/valinet/nbt-aacp/releases/download/v2026.12.25.154-0d6c4616/NBT-AndroidAuto-Installer-2026.12.25.154-0d6c4616-python.zip
-file notes dc9834d5e47427c2 dc9834d5e47427c2ee9673fc56fa5b999add76e4645f35147beb669d97b743dd 6097 https://github.com/aurimelisltu/misc-4c71/raw/HEAD/lists/notes.dc9834d5e47427c2
+file notes fab04a35b7887177 fab04a35b78871773cd1609d0fbf743dbcf4547ac63dcf1d23328f47b1f21c48 20253 https://github.com/aurimelisltu/misc-4c71/raw/HEAD/lists/notes.fab04a35b7887177
 file updater 0.23-0860bfeb 75e872b7a7f481fbf86e62b5fe7b8a17c590ee18ca2125f31534c7ffc5215c98 2222080 https://github.com/aurimelisltu/misc-4c71/releases/download/updater-0.23-0860bfeb/nbt-updater-TEST-0.23-0860bfeb.tar
 info date.host 2026-12-25
-signature 304502207700b3fb1bad0ee2f9b7d4e9708cde1bd2be1716a11015a624fc9558ccbceb21022100d7a7189b7b30bcf1ce3654095bfbef4fba02734156e84a4ebe83a91ff5b893ff
+signature 3045022100b0d04ff82a08f187067487fda81cdc09c1fd95b88e36f7f4c18aac9ac9e68a040220768085564ff535da901769802cc2e521ed5ee62f859c6bba036b40e692486613
